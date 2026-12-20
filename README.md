@@ -425,6 +425,7 @@ DeepSeek Harness（dsh）Web GUI 技能中枢：浏览/搜索完整本地技能�
 - [Claude Code 2.1.299 — the mod surface](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) - Added `$.prompt.media` so a `prompt.submit` hook of a mod installed by managed…
 - [Claude Code 2.1.300 — the mod surface](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) - Added `virtualText` to a mod.
 - [Claude Code 2.1.301 — the mod surface](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) - Added `rows` to a mod.
+- [ReMynd](https://remyndai.com) - Mac과 AI 에이전트에 로컬 포토그래픽 메모리를 제공하는 macOS 데스크톱 앱. 활성 창 캡처와 Mac 로컬 음성 전사를 지원하며 기본적으로 사용자 컴퓨터에 저장됩니다.
 
 </details>
 
